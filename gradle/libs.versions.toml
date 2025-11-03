@@ -173,7 +173,7 @@ androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "j
 
 [plugins]
 convention-android-application = { id = "ru.nb.convention.android.application", version = "unspecified" }
-#convention-android-application-compose = { id = "com.plcoding.convention.android.application.compose", version = "unspecified" }
+convention-android-application-compose = { id = "ru.nb.convention.android.application.compose", version = "unspecified" }
 #convention-cmp-application = { id = "com.plcoding.convention.cmp.application", version = "unspecified" }
 #convention-kmp-library = { id = "com.plcoding.convention.kmp.library", version = "unspecified" }
 #convention-cmp-library = { id = "com.plcoding.convention.cmp.library", version = "unspecified" }
