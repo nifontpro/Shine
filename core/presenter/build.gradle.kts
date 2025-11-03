@@ -1,7 +1,6 @@
 plugins {
 	alias(libs.plugins.kotlin.multiplatform)
 	alias(libs.plugins.android.kotlin.multiplatform.library)
-	alias(libs.plugins.android.lint)
 }
 
 kotlin {
@@ -11,8 +10,8 @@ kotlin {
 	// See: https://kotlinlang.org/docs/multiplatform-discover-project.html#targets
 	androidLibrary {
 		namespace = "ru.nb.core.presenter"
-		compileSdk = 36
-		minSdk = 30
+		minSdk = libs.versions.projectMinSdkVersion.get().toInt()
+		compileSdk =libs.versions.projectCompileSdkVersion.get().toInt()
 
 		withHostTestBuilder {
 		}
@@ -59,9 +58,9 @@ kotlin {
 	sourceSets {
 		commonMain {
 			dependencies {
-				implementation(libs.kotlin.stdlib)
-				// Add KMP dependencies here
 				implementation(projects.core.domain)
+
+				implementation(libs.kotlin.stdlib)
 			}
 		}
 

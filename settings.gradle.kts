@@ -2,6 +2,7 @@ rootProject.name = "Shine"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             mavenContent {
@@ -42,4 +43,4 @@ include(":feat:auth:presenter")
 include(":feat:chat:presenter")
 include(":feat:chat:domain")
 include(":feat:chat:data")
-include(":chat:presenter:db")
+include(":feat:chat:db")

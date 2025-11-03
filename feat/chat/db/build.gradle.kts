@@ -1,7 +1,6 @@
 plugins {
 	alias(libs.plugins.kotlin.multiplatform)
 	alias(libs.plugins.android.kotlin.multiplatform.library)
-	alias(libs.plugins.android.lint)
 }
 
 kotlin {
@@ -11,8 +10,8 @@ kotlin {
 	// See: https://kotlinlang.org/docs/multiplatform-discover-project.html#targets
 	androidLibrary {
 		namespace = "ru.nb.chat.db"
-		compileSdk = 36
-		minSdk = 30
+		minSdk = libs.versions.projectMinSdkVersion.get().toInt()
+		compileSdk =libs.versions.projectCompileSdkVersion.get().toInt()
 
 		withHostTestBuilder {
 		}
@@ -31,7 +30,7 @@ kotlin {
 	// A step-by-step guide on how to include this library in an XCode
 	// project can be found here:
 	// https://developer.android.com/kotlin/multiplatform/migrate
-	val xcfName = "chat:presenter:dbKit"
+	val xcfName = "feat:chat:dbKit"
 
 	iosX64 {
 		binaries.framework {
@@ -59,8 +58,10 @@ kotlin {
 	sourceSets {
 		commonMain {
 			dependencies {
+				implementation(projects.core.domain)
+				implementation(projects.feat.chat.domain)
+
 				implementation(libs.kotlin.stdlib)
-				// Add KMP dependencies here
 			}
 		}
 
