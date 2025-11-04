@@ -11,6 +11,7 @@ dependencies {
 	compileOnly(libs.android.tools.common)
 	compileOnly(libs.kotlin.gradlePlugin)
 	compileOnly(libs.compose.gradlePlugin)
+	compileOnly(libs.ksp.gradlePlugin)
 }
 
 java {
@@ -44,6 +45,10 @@ gradlePlugin {
 		register("cmpApplication") {
 			id = "ru.nb.convention.cmp.application"
 			implementationClass = "CmpApplicationConventionPlugin"
+		}
+		register("kmpLibrary") {
+			id = "ru.nb.convention.kmp.library"
+			implementationClass = "KmpLibraryConventionPlugin"
 		}
 	}
 }
