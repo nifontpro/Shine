@@ -50,5 +50,13 @@ gradlePlugin {
 			id = "ru.nb.convention.kmp.library"
 			implementationClass = "KmpLibraryConventionPlugin"
 		}
+		register("cmpLibrary") {
+			id = "ru.nb.convention.cmp.library"
+			implementationClass = "CmpLibraryConventionPlugin"
+		}
+		register("cmpFeature") {
+			id = "ru.nb.convention.cmp.feature"
+			implementationClass = "CmpFeatureConventionPlugin"
+		}
 	}
 }

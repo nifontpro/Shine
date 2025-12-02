@@ -176,8 +176,8 @@ convention-android-application = { id = "ru.nb.convention.android.application", 
 convention-android-application-compose = { id = "ru.nb.convention.android.application.compose", version = "unspecified" }
 convention-cmp-application = { id = "ru.nb.convention.cmp.application", version = "unspecified" }
 convention-kmp-library = { id = "ru.nb.convention.kmp.library", version = "unspecified" }
-#convention-cmp-library = { id = "com.plcoding.convention.cmp.library", version = "unspecified" }
-#convention-cmp-feature = { id = "com.plcoding.convention.cmp.feature", version = "unspecified" }
+convention-cmp-library = { id = "ru.nb.convention.cmp.library", version = "unspecified" }
+convention-cmp-feature = { id = "ru.nb.convention.cmp.feature", version = "unspecified" }
 #convention-buildkonfig = { id = "com.plcoding.convention.buildkonfig", version = "unspecified" }
 #convention-room = { id = "com.plcoding.convention.room", version = "unspecified" }
 
