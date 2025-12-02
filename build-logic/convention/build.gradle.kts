@@ -12,6 +12,9 @@ dependencies {
 	compileOnly(libs.kotlin.gradlePlugin)
 	compileOnly(libs.compose.gradlePlugin)
 	compileOnly(libs.ksp.gradlePlugin)
+	implementation(libs.buildkonfig.gradlePlugin)
+	implementation(libs.buildkonfig.compiler)
+
 }
 
 java {
@@ -57,6 +60,10 @@ gradlePlugin {
 		register("cmpFeature") {
 			id = "ru.nb.convention.cmp.feature"
 			implementationClass = "CmpFeatureConventionPlugin"
+		}
+		register("buildKonfig") {
+			id = "ru.nb.convention.buildkonfig"
+			implementationClass = "BuildKonfigConventionPlugin"
 		}
 	}
 }
