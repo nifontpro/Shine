@@ -36,7 +36,7 @@ kotlinx-datetime = "0.7.1"
 # Third party
 koin = "4.1.1"
 ktor = "3.2.3"
-room = "2.7.2"
+room = "2.8.4"
 sqlite = "2.5.2"
 datastore = "1.1.7"
 firebase-bom = "34.0.0"
@@ -179,7 +179,7 @@ convention-kmp-library = { id = "ru.nb.convention.kmp.library", version = "unspe
 convention-cmp-library = { id = "ru.nb.convention.cmp.library", version = "unspecified" }
 convention-cmp-feature = { id = "ru.nb.convention.cmp.feature", version = "unspecified" }
 convention-buildkonfig = { id = "ru.nb.convention.buildkonfig", version = "unspecified" }
-#convention-room = { id = "com.plcoding.convention.room", version = "unspecified" }
+convention-room = { id = "ru.nb.convention.room", version = "unspecified" }
 
 # Android
 android-application = { id = "com.android.application", version.ref = "agp" }
