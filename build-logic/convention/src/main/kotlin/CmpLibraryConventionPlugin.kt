@@ -2,7 +2,6 @@ import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.dependencies
 import ru.nb.shine.convention.libs
-import kotlin.text.get
 
 class CmpLibraryConventionPlugin : Plugin<Project> {
 
