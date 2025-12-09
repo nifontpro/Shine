@@ -6,8 +6,9 @@ kotlin {
 	sourceSets {
 		commonMain {
 			dependencies {
+				implementation(projects.core.presenter)
+
 				implementation(libs.kotlin.stdlib)
-				// Add KMP dependencies here
 				implementation(compose.components.resources)
 				implementation(compose.components.uiToolingPreview)
 
