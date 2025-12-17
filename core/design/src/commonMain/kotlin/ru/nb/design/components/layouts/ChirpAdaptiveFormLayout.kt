@@ -76,6 +76,16 @@ fun ChirpAdaptiveFormLayout(
 				horizontalArrangement = Arrangement.spacedBy(16.dp),
 				modifier = modifier
 					.fillMaxSize()
+					/*
+					Вызов .consumeWindowInsets(WindowInsets.displayCutout) означает,
+					что данный компонент занимает пространство под вырезом экрана и
+					обрабатывает эти инсерты самостоятельно, не оставляя дополнительных
+					отступов со стороны системы. Это позволяет разместить контент ближе
+					к краям экрана, в том числе под областью выреза, что часто используется
+					для более гибкого и современного дизайна интерфейса.
+					Такой подход типичен в адаптивных макетах, особенно когда важно максимально
+					использовать доступную площадь экрана.
+					 */
 					.consumeWindowInsets(WindowInsets.displayCutout)
 			) {
 				Column(
@@ -114,6 +124,12 @@ fun ChirpAdaptiveFormLayout(
 				logo()
 				Column(
 					modifier = Modifier
+						/*
+						Конкретно, widthIn(max = 480.dp) означает,
+						что ширина элемента не будет превышать
+						480 плотно-независимых пикселей (dp),
+						независимо от размеров родительского контейнера.
+						 */
 						.widthIn(max = 480.dp)
 						.fillMaxWidth()
 						.clip(RoundedCornerShape(32.dp))
