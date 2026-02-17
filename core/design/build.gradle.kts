@@ -9,8 +9,8 @@ kotlin {
 				implementation(projects.core.presenter)
 
 				implementation(libs.kotlin.stdlib)
-				implementation(compose.components.resources)
-				implementation(compose.components.uiToolingPreview)
+				implementation(libs.jetbrains.compose.resources)
+				implementation(libs.jetbrains.compose.preview)
 
 			}
 		}

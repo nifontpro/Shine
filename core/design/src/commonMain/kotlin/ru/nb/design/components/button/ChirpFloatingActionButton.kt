@@ -8,8 +8,9 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Devices
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import org.jetbrains.compose.ui.tooling.preview.Preview
 import ru.nb.design.theme.ShineTheme
 
 @Composable
@@ -29,7 +30,7 @@ fun ChirpFloatingActionButton(
 }
 
 @Composable
-@Preview
+@Preview(device = Devices.PIXEL)
 fun ChirpFloatingActionButtonPreview() {
 	ShineTheme {
 	    ChirpFloatingActionButton(

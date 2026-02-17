@@ -18,13 +18,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import org.jetbrains.compose.resources.painterResource
-import org.jetbrains.compose.ui.tooling.preview.Preview
 import ru.nb.design.theme.ShineTheme
 import shine.composeapp.generated.resources.Res
 import shine.composeapp.generated.resources.compose_multiplatform
 
 @Composable
-@Preview
 fun App() {
 	ShineTheme {
 		var showContent by remember { mutableStateOf(false) }
