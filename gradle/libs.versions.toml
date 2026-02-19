@@ -1,9 +1,9 @@
 [versions]
 # Build tools
-agp = "8.13.2"
+agp = "9.0.1"
 composeBom = "2026.02.00"
 kotlin = "2.3.10"
-ksp = "2.3.2"
+ksp = "2.3.4"
 google-services = "4.4.4"
 
 androidDesugarJdkLibs = "2.1.5"
@@ -61,6 +61,9 @@ projectVersionCode = "1"
 runner = "1.7.0"
 junit = "1.3.0"
 jsystemthemedetector = "3.9.1"
+junitVersion = "4.13.2"
+espressoCore = "3.7.0"
+material = "1.13.0"
 
 [libraries]
 # Kotlin
@@ -76,9 +79,11 @@ androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidx
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidx-activity" }
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompatVersion" }
 androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "androidx-activity" }
-jetbrains-compose-viewmodel = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "compose-lifecycle" }
 koin-core-viewmodel = { group = "io.insert-koin", name = "koin-core-viewmodel", version.ref = "koin" }
 core-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "core-splashscreen" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
 
 androidx-test-core = { module = "androidx.test:core", version.ref = "androidx-test-core" }
 
@@ -99,6 +104,7 @@ jetbrains-compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref= "j
 jetbrains-compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref= "jetbrains-compose" }
 jetbrains-compose-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref= "jetbrains-compose" }
 jetbrains-compose-preview = { module = "org.jetbrains.compose.ui:ui-tooling-preview", version.ref= "jetbrains-compose" }
+jetbrains-compose-viewmodel = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "compose-lifecycle" }
 jetbrains-lifecycle-viewmodel = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel", version.ref = "compose-lifecycle" }
 jetbrains-lifecycle-compose = { group = "org.jetbrains.androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "compose-lifecycle" }
 jetbrains-lifecycle-viewmodel-savedstate = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-savedstate", version.ref = "compose-lifecycle" }
@@ -170,6 +176,9 @@ androidx-lifecycle-process = { module = "androidx.lifecycle:lifecycle-process", 
 koin-bom = { group = "io.insert-koin", name = "koin-bom", version.ref = "koin" }
 androidx-runner = { group = "androidx.test", name = "runner", version.ref = "runner" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junit" }
+junit = { group = "junit", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 
 [plugins]
 convention-android-application = { id = "ru.nb.convention.android.application", version = "unspecified" }

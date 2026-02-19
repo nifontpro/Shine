@@ -4,6 +4,13 @@ plugins {
 }
 
 kotlin {
+	androidLibrary {
+		compileSdk = 36
+		minSdk = 26
+		namespace = "ru.nb.shine.composeapp"
+		experimentalProperties["android.experimental.kmp.enableAndroidResources"] = true
+	}
+
 	sourceSets {
 		androidMain.dependencies {
 			implementation(libs.androidx.compose.ui.tooling.preview)
