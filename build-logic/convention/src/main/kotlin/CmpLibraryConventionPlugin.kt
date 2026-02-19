@@ -1,6 +1,7 @@
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.dependencies
+import ru.nb.shine.convention.configureAndroidLibraryTarget
 import ru.nb.shine.convention.libs
 
 class CmpLibraryConventionPlugin : Plugin<Project> {
@@ -13,11 +14,15 @@ class CmpLibraryConventionPlugin : Plugin<Project> {
 				apply("org.jetbrains.compose")
 			}
 
+			configureAndroidLibraryTarget()
+
 			dependencies {
 				"commonMainImplementation"(libs.findLibrary("jetbrains-compose-ui").get())
 				"commonMainImplementation"(libs.findLibrary("jetbrains-compose-foundation").get())
 				"commonMainImplementation"(libs.findLibrary("jetbrains-compose-material3").get())
 				"commonMainImplementation"(libs.findLibrary("jetbrains-compose-material-icons-core").get())
+
+				// Single-variant model: use androidMainImplementation instead of debugImplementation
 				"androidMainImplementation"(libs.findLibrary("androidx-compose-ui-tooling").get())
 			}
 		}

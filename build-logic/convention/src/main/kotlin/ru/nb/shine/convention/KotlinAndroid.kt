@@ -9,9 +9,9 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 internal fun Project.configureKotlinAndroid(
-	applicationExtension: ApplicationExtension
+	extension: ApplicationExtension
 ) {
-	with(applicationExtension) {
+	with(extension) {
 		compileSdk = libs.findVersion("projectCompileSdkVersion").get().toString().toInt()
 
 		defaultConfig.minSdk = libs.findVersion("projectMinSdkVersion").get().toString().toInt()

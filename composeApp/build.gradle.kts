@@ -1,21 +1,21 @@
 plugins {
 	alias(libs.plugins.convention.cmp.application)
 	alias(libs.plugins.compose.hot.reload)
+	alias(libs.plugins.conveyor)
 }
 
 kotlin {
 	androidLibrary {
+		namespace = "ru.nb.shine.shared"
 		compileSdk = 36
 		minSdk = 26
-		namespace = "ru.nb.shine.composeapp"
-		experimentalProperties["android.experimental.kmp.enableAndroidResources"] = true
+
+		androidResources {
+			enable = true
+		}
 	}
 
 	sourceSets {
-		androidMain.dependencies {
-			implementation(libs.androidx.compose.ui.tooling.preview)
-			implementation(libs.androidx.activity.compose)
-		}
 		commonMain.dependencies {
 			implementation(projects.core.domain)
 			implementation(projects.core.presenter)
@@ -38,6 +38,38 @@ kotlin {
 			implementation(libs.jetbrains.compose.preview)
 			implementation(libs.jetbrains.compose.viewmodel)
 			implementation(libs.jetbrains.lifecycle.compose)
+		}
+
+		desktopMain.dependencies {
+			implementation(projects.core.presenter)
+			implementation(compose.desktop.currentOs)
+			implementation(libs.kotlinx.coroutines.swing)
+			implementation(libs.kotlin.stdlib)
+			implementation(libs.koin.compose)
+			implementation(libs.koin.compose.viewmodel)
+			implementation(libs.koin.compose.viewmodel)
+			implementation(libs.jsystemthemedetector)
+
+			implementation(compose.desktop.linux_x64)
+			implementation(compose.desktop.linux_arm64)
+			implementation(compose.desktop.macos_x64)
+			implementation(compose.desktop.macos_arm64)
+			implementation(compose.desktop.windows_x64)
+			implementation(compose.desktop.windows_arm64)
+		}
+	}
+}
+
+//compose.resources {
+//	packageOfResClass = "ru.nb.shine.shared"
+//}
+
+compose.desktop {
+	application {
+		mainClass = "ru.nb.shine.MainKt"
+
+		nativeDistributions {
+			packageName = "ru.nb.shine"
 		}
 	}
 }

@@ -1,4 +1,4 @@
-package ru.iw.shine.androidapp
+package ru.nb.shine.androidapp
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

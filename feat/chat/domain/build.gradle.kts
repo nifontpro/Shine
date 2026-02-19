@@ -6,9 +6,11 @@ kotlin {
 	sourceSets {
 		commonMain {
 			dependencies {
+				implementation(projects.core.domain)
+				implementation(libs.kotlinx.coroutines.core)
+
 				implementation(libs.kotlin.stdlib)
 
-				implementation(projects.core.domain)
 			}
 		}
 

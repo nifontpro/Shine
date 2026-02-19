@@ -26,6 +26,7 @@ dependencyResolutionManagement {
             }
         }
         mavenCentral()
+        maven(url = "https://jitpack.io")
     }
 }
 
@@ -33,6 +34,7 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
+include(":androidApp")
 include(":composeApp")
 include(":core:presenter")
 include(":core:domain")
@@ -44,4 +46,4 @@ include(":feat:chat:presenter")
 include(":feat:chat:domain")
 include(":feat:chat:data")
 include(":feat:chat:db")
-include(":androidApp")
+

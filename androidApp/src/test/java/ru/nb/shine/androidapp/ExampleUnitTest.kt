@@ -1,4 +1,4 @@
-package ru.iw.shine.androidapp
+package ru.nb.shine.androidapp
 
 import org.junit.Test
 

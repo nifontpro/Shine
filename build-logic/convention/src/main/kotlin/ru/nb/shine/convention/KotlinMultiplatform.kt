@@ -7,14 +7,9 @@ import org.jetbrains.kotlin.gradle.dsl.KotlinMultiplatformExtension
 
 internal fun Project.configureKotlinMultiplatform() {
 	configureAndroidLibraryTarget()
+	configureDesktopTarget()
 
 	extensions.configure<KotlinMultiplatformExtension> {
-		extensions.configure<KotlinMultiplatformAndroidLibraryExtension> {
-			compileSdk = 36
-			minSdk = 26
-			namespace = pathToPackageName()
-			experimentalProperties["android.experimental.kmp.enableAndroidResources"] = true
-		}
 
 		listOf(
 			iosX64(),
@@ -25,6 +20,14 @@ internal fun Project.configureKotlinMultiplatform() {
 				baseName = this@configureKotlinMultiplatform.pathToFrameworkName()
 			}
 		}
+
+		extensions.configure<KotlinMultiplatformAndroidLibraryExtension> {
+			minSdk = 26
+			compileSdk = 36
+			namespace = pathToPackageName()
+		}
+
+		applyHierarchyTemplate()
 
 		compilerOptions {
 			freeCompilerArgs.add("-Xexpect-actual-classes")

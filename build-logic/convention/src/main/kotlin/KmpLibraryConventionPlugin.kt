@@ -1,13 +1,8 @@
-import com.android.build.api.dsl.LibraryExtension
 import org.gradle.api.Plugin
 import org.gradle.api.Project
-import org.gradle.kotlin.dsl.configure
 import org.gradle.kotlin.dsl.dependencies
-import ru.nb.shine.convention.configureKotlinAndroid
 import ru.nb.shine.convention.configureKotlinMultiplatform
 import ru.nb.shine.convention.libs
-import ru.nb.shine.convention.pathToResourcePrefix
-import kotlin.collections.set
 
 class KmpLibraryConventionPlugin : Plugin<Project> {
 
