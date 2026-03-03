@@ -30,6 +30,8 @@ kotlin {
 			implementation(projects.feat.chat.data)
 			implementation(projects.feat.chat.db)
 
+			implementation(libs.bundles.koin.common)
+
 			implementation(libs.jetbrains.compose.runtime)
 			implementation(libs.jetbrains.compose.foundation)
 			implementation(libs.jetbrains.compose.material3)
